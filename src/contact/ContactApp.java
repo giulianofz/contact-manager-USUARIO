@@ -7,5 +7,7 @@ public class ContactApp {
     public static void main(String[] args) {
         ArrayList<Contact> contacts = new ArrayList<>();
         System.out.println("Contact Manager - Version inicial");
+        System.out.println("Copyright 2025 – Todos los derechos reservados");
+
     }
 }
