@@ -24,8 +24,13 @@ public class Contact {
         return email;
     }
 
+    // Método nuevo para la persistencia
+    public String toDataString() {
+        return name + ";" + phone + ";" + email;
+    }
+
     @Override
     public String toString() {
-        return name + " - " + phone + " - " + email;
+        return "Nombre: " + name + " | Tel: " + phone + " | Email: " + email;
     }
 }
