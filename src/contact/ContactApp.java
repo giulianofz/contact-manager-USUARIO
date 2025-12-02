@@ -9,6 +9,10 @@ public class ContactApp {
     private static List<Contact> contacts = new ArrayList<>();
 
     public static void main(String[] args) {
+        ArrayList<Contact> contacts = new ArrayList<>();
+        System.out.println("Contact Manager - Estable v0.1");
+        System.out.println("Copyright 2025 – Todos los derechos reservados");
+
         Scanner sc = new Scanner(System.in);
         int option = 0;
         do {
