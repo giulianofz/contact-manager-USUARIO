@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class ContactApp {
 
+
     public static void main(String[] args) {
         ArrayList<Contact> contacts = new ArrayList<>();
         System.out.println("Contact Manager - Versión 0.2");
